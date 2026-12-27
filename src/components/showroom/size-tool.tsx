@@ -58,16 +58,16 @@ export function SizeTool({ items }: { items: Item[] }) {
 
 const css = `
 .sz { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 32px 0 56px; }
-.sz-figure { display: grid; place-items: center; padding: 32px; border-radius: 24px; background: radial-gradient(circle, #3a4a3d, var(--charcoal) 75%); perspective: 900px; }
-.sz-figure svg { width: min(100%, 360px); fill: #eef2eb; filter: drop-shadow(0 24px 30px rgba(0,0,0,.45)); animation: sz-sway 6s ease-in-out infinite alternate; }
+.sz-figure { display: grid; place-items: center; padding: 32px; border-radius: 24px; background: radial-gradient(circle, #4a403a, var(--charcoal) 75%); perspective: 900px; }
+.sz-figure svg { width: min(100%, 360px); fill: #f8f0e5; filter: drop-shadow(0 24px 30px rgba(0,0,0,.45)); animation: sz-sway 6s ease-in-out infinite alternate; }
 .sz-line { fill: none; stroke: #a9664a; stroke-width: 4; stroke-dasharray: 8 5; }
 @keyframes sz-sway { from { transform: rotateY(-16deg); } to { transform: rotateY(16deg); } }
 .sz-units { display: flex; gap: 8px; margin-bottom: 16px; }
 .sz-units button { min-width: 64px; min-height: 40px; border: 1px solid var(--ui-deep); border-radius: 999px; background: transparent; color: var(--ui-deep); cursor: pointer; }
-.sz-units button[aria-pressed="true"] { background: var(--ui-deep); color: #fff; }
-.sz-row { display: grid; gap: 6px; margin-bottom: 14px; padding: 18px 20px; border: 2px solid transparent; border-radius: 18px; background: #fff; box-shadow: 0 14px 34px rgba(25,55,36,.1); }
+.sz-units button[aria-pressed="true"] { background: var(--ui-deep); color: #fcf8f3; }
+.sz-row { display: grid; gap: 6px; margin-bottom: 14px; padding: 18px 20px; border: 2px solid transparent; border-radius: 18px; background: #fcf8f3; box-shadow: 0 14px 34px rgba(68,23,30,.1); }
 .sz-row.is-active { border-color: var(--ui-fresh-deep); }
-.sz-row small { color: #62665e; line-height: 1.6; }
+.sz-row small { color: #6a605a; line-height: 1.6; }
 .sz-row input { min-height: 42px; padding: 0 12px; border: 1px solid var(--line-light); border-radius: 10px; font: inherit; }
 .sz-send { display: inline-block; padding: 14px 22px; border-radius: 999px; background: var(--ui-fresh); color: var(--ui-deep); font-weight: 700; }
 @media (max-width: 760px) { .sz { grid-template-columns: 1fr; } }

@@ -8,7 +8,7 @@ export function ShowroomSoftboxLighting() {
 
   return (
     <>
-      <hemisphereLight args={["#fff7e9", "#525d4c", lighting.hemisphereIntensity]} />
+      <hemisphereLight args={["#fbf5ed", "#5d534c", lighting.hemisphereIntensity]} />
       <ambientLight color="#f6efe2" intensity={lighting.ambientIntensity} />
       <directionalLight
         castShadow
@@ -26,13 +26,13 @@ export function ShowroomSoftboxLighting() {
         shadow-bias={-0.00025}
         shadow-normalBias={0.025}
       />
-      <directionalLight position={[5, 5, -4]} intensity={lighting.fillIntensity} color="#dce5d8" />
+      <directionalLight position={[5, 5, -4]} intensity={lighting.fillIntensity} color="#f1ddbb" />
       <spotLight
         position={[0, 7, 3]}
         angle={0.72}
         penumbra={0.82}
         intensity={lighting.rimIntensity}
-        color="#fff3de"
+        color="#f8f0e5"
       />
     </>
   );

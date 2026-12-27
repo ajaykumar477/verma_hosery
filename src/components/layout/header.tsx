@@ -100,7 +100,7 @@ export function Header() {
 }
 
 const css = `
-.site-header { box-shadow: 0 8px 30px rgba(25,55,36,.08); }
+.site-header { box-shadow: 0 8px 30px rgba(68,23,30,.08); }
 .site-header .brand-mark { transition: transform .4s ease; }
 .site-header .brand:hover .brand-mark { transform: perspective(300px) rotateY(18deg); }
 .site-header .header-actions { display: flex; align-items: center; gap: 8px; }
@@ -108,9 +108,9 @@ const css = `
 .site-header .main-nav a:not(.nav-cta) { padding-block: 8px; }
 .hd-cart { position: relative; display: grid; width: 42px; height: 42px; place-items: center; border: 1px solid var(--line-light); border-radius: 50%; }
 .hd-cart span { position: absolute; top: -4px; right: -4px; display: grid; min-width: 19px; height: 19px; place-items: center; border-radius: 999px; background: var(--ui-fresh); color: var(--ui-deep); font-size: 10px; font-weight: 700; }
-.site-header::after { content: ""; position: absolute; right: 0; bottom: -1px; left: 0; height: 2px; background: linear-gradient(90deg, transparent, #6fe8ff, #c9ef83, transparent); }
-.site-header .main-nav a:not(.nav-cta):hover { text-shadow: 0 0 14px rgba(111,232,255,.8); }
-.site-header .nav-cta:hover, .hd-cart:hover { box-shadow: 0 0 20px rgba(111,232,255,.55); }
+.site-header::after { content: ""; position: absolute; right: 0; bottom: -1px; left: 0; height: 2px; background: linear-gradient(90deg, transparent, #e7c487, #e7c58b, transparent); }
+.site-header .main-nav a:not(.nav-cta):hover { text-shadow: 0 0 14px rgba(231,196,135,.8); }
+.site-header .nav-cta:hover, .hd-cart:hover { box-shadow: 0 0 20px rgba(231,196,135,.55); }
 .hd-cart span { animation: hd-pop .4s ease; }
 @keyframes hd-pop { 50% { transform: scale(1.45); } }
 @media (prefers-reduced-motion: reduce) { .hd-cart span { animation: none; } }

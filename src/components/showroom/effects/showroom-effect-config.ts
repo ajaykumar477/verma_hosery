@@ -52,7 +52,7 @@ export const showroomEffectConfig = {
     quality: "low",
     method: "exponential-distance",
     density: 0.022,
-    color: "#0a1512",
+    color: "#1f0a0e",
   },
   depthOfField: {
     enabled: false,

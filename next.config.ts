@@ -23,7 +23,9 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async redirects() {
+    return [{ source: "/lookbook", destination: "/collections", permanent: true }];
+  },
 };
-
 export default nextConfig;
 

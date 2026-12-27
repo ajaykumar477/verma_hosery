@@ -1,43 +1,32 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, ArrowUpRight, Layers3, MessageCircleMore, Store } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { catalogueCategories, formatIndianPhone, shopPhoneNumbers } from "@/config/catalogue";
 import { siteConfig } from "@/config/site";
 import { LanguageText } from "@/components/language-provider";
 import { ShowroomHero } from "@/components/showroom/showroom-3d";
-import { Coverflow, FlipCards, Ribbon } from "@/components/showroom/future";
 
 export const metadata: Metadata = {
   title: "About",
   description: "About " + siteConfig.name + ", a hosiery and ready-made garments wholesale shop.",
 };
 
-const buyerSteps = [
+const purpose = [
   {
-    number: "01",
-    title: "Browse the range",
-    titleHi: "रेंज देखें",
-    copy: "Start with fabrics, apparel, hosiery, or the category your customers ask for.",
-    copyHi: "कपड़ों, परिधानों, होज़री या आपके ग्राहकों की मांग वाली श्रेणी से शुरुआत करें।",
-    icon: Layers3,
+    title: { en: "Our mission", hi: "हमारा लक्ष्य" },
+    text: { en: "To make wholesale buying simple for shopkeepers, with a clear range, honest answers and easy ordering.", hi: "साफ़ रेंज, सच्चे जवाब और आसान ऑर्डर से दुकानदारों के लिए थोक खरीद सरल बनाना।" },
   },
   {
-    number: "02",
-    title: "Make a shortlist",
-    titleHi: "अपनी सूची बनाएं",
-    copy: "Note the styles, quantities, and details you want the shop to check.",
-    copyHi: "वे स्टाइल, मात्रा और विवरण लिखें जिनकी दुकान से पुष्टि करनी है।",
-    icon: Store,
+    title: { en: "Our vision", hi: "हमारी सोच" },
+    text: { en: "To be a wholesale partner that retailers around Charkhi Dadri trust and return to.", hi: "ऐसा थोक साथी बनना जिस पर चरखी दादरी और आसपास के दुकानदार भरोसा करें और बार-बार आएं।" },
   },
-  {
-    number: "03",
-    title: "Ask the shop",
-    titleHi: "दुकान से पूछें",
-    copy: "Use the enquiry page to prepare your buying brief and continue the conversation directly.",
-    copyHi: "खरीद जानकारी तैयार करके सीधे दुकान से बातचीत शुरू करें।",
-    icon: MessageCircleMore,
-  },
+];
+
+const values = [
+  { title: { en: "Clear terms", hi: "साफ़ शर्तें" }, text: { en: "Rate, quantity and transport are agreed before you order.", hi: "रेट, मात्रा और ट्रांसपोर्ट ऑर्डर से पहले तय होते हैं।" } },
+  { title: { en: "Everyday range", hi: "रोज़मर्रा की रेंज" }, text: { en: "Hosiery, garments and fabrics that customers ask for.", hi: "होज़री, रेडीमेड और कपड़े, जिनकी ग्राहकों में मांग है।" } },
+  { title: { en: "Direct contact", hi: "सीधा संपर्क" }, text: { en: "Speak to the shop by phone, WhatsApp or in person.", hi: "फ़ोन, WhatsApp या दुकान पर सीधे बात करें।" } },
 ];
 
 const buyers = [
@@ -68,14 +57,11 @@ export default function AboutPage() {
     <section className="vh-inner vh-about-page">
       <div className="vh-container">
         <ShowroomHero
-          title="A real shop. A closer look."
-          titleHi="असली दुकान। करीब से देखें।"
+          title="Stocking local shops, the simple way."
+          titleHi="दुकानों का स्टॉक, आसान तरीके से।"
           text="Hosiery and ready-made garments for retailers and wholesale buyers."
           textHi="खुदरा और थोक खरीदारों के लिए होज़री और रेडीमेड कपड़े।"
         />
-
-        <Ribbon />
-        <Coverflow />
 
         <div className="vh-about-feature">
           <figure className="vh-about-feature__photo">
@@ -90,10 +76,10 @@ export default function AboutPage() {
             <figcaption><LanguageText en="VERMA READYMADE GARMENTS · SHOWROOM" hi="VERMA READYMADE GARMENTS · शोरूम" /></figcaption>
           </figure>
           <div className="vh-about-feature__copy">
-            <p className="vh-eyebrow vh-eyebrow--dark"><span>02</span> <LanguageText en="A wholesale starting point" hi="थोक खरीद की शुरुआत" /></p>
-            <h2><LanguageText en="See the range." hi="रेंज देखें।" /><br /><LanguageText en="Build your" hi="अपनी" />{" "}<em><LanguageText en="shortlist." hi="सूची बनाएं।" /></em></h2>
+            <p className="vh-eyebrow vh-eyebrow--dark"><span>01</span> <LanguageText en="Who we are" hi="हम कौन हैं" /></p>
+            <h2><LanguageText en="Your wholesale shop in" hi="आपकी थोक दुकान," />{" "}<em><LanguageText en="Charkhi Dadri." hi="चरखी दादरी में।" /></em></h2>
             <p>
-              <LanguageText en="Browse fabrics, apparel, and hosiery, then call to check current styles, sizes, availability, and trade terms. The shop can confirm the details for the order you are planning." hi="कपड़ों, परिधानों और होज़री को देखें। मौजूदा स्टाइल, साइज़, उपलब्धता और व्यापार की शर्तें दुकान से पूछें।" />
+              <LanguageText en="Verma Readymade Garments is a wholesale shop for hosiery and ready-made garments in Charkhi Dadri, Haryana. We supply retail shops, new sellers and bulk buyers. Browse the range online, then talk to us to confirm stock, sizes and rates." hi="Verma Readymade Garments, चरखी दादरी (हरियाणा) में होज़री और रेडीमेड कपड़ों की थोक दुकान है। हम रिटेल दुकानों, नए विक्रेताओं और थोक खरीदारों को सामान देते हैं। रेंज ऑनलाइन देखें, फिर स्टॉक, साइज़ और रेट के लिए हमसे बात करें।" />
             </p>
             <div className="vh-about-feature__tags">
               <span><LanguageText en="HOSIERY" hi="होज़री" /></span><span><LanguageText en="READY-MADE GARMENTS" hi="रेडीमेड कपड़े" /></span><span><LanguageText en="WHOLESALE" hi="थोक" /></span>
@@ -103,30 +89,39 @@ export default function AboutPage() {
         </div>
 
         <div className="vh-about-buyers">
-          <p className="vh-eyebrow vh-eyebrow--dark"><span>03</span> <LanguageText en="Who buys here" hi="किसके लिए" /></p>
+          <p className="vh-eyebrow vh-eyebrow--dark"><span>02</span> <LanguageText en="Mission and vision" hi="लक्ष्य और सोच" /></p>
           <div>
-            {buyers.map((buyer) => (
-              <article key={buyer.title.en}>
-                <h3><LanguageText {...buyer.title} /></h3>
-                <p><LanguageText {...buyer.text} /></p>
+            {purpose.map((item) => (
+              <article key={item.title.en}>
+                <h3><LanguageText {...item.title} /></h3>
+                <p><LanguageText {...item.text} /></p>
               </article>
             ))}
           </div>
         </div>
 
-        <div className="vh-about__process-heading">
-          <p className="vh-eyebrow vh-eyebrow--dark"><span>04</span> <LanguageText en="Your next steps" hi="आपके अगले कदम" /></p>
-          <h2><LanguageText en="A simple way to start." hi="शुरुआत का आसान तरीका।" /></h2>
+        <div className="vh-about-buyers">
+          <p className="vh-eyebrow vh-eyebrow--dark"><span>03</span> <LanguageText en="What we stand for" hi="हमारे मूल्य" /></p>
+          <div>
+            {values.map((item) => (
+              <article key={item.title.en}>
+                <h3><LanguageText {...item.title} /></h3>
+                <p><LanguageText {...item.text} /></p>
+              </article>
+            ))}
+          </div>
         </div>
-        <div className="vh-about__steps">
-          {buyerSteps.map(({ number, title, titleHi, copy, copyHi, icon: Icon }) => (
-            <article key={number}>
-              <span>{number}</span>
-              <Icon size={21} strokeWidth={1.4} />
-              <h3><LanguageText en={title} hi={titleHi} /></h3>
-              <p><LanguageText en={copy} hi={copyHi} /></p>
-            </article>
-          ))}
+
+        <div className="vh-about-buyers">
+          <p className="vh-eyebrow vh-eyebrow--dark"><span>04</span> <LanguageText en="Who buys here" hi="किसके लिए" /></p>
+          <div>
+            {buyers.map((item) => (
+              <article key={item.title.en}>
+                <h3><LanguageText {...item.title} /></h3>
+                <p><LanguageText {...item.text} /></p>
+              </article>
+            ))}
+          </div>
         </div>
 
         <div className="vh-about-confirm">
@@ -169,14 +164,6 @@ export default function AboutPage() {
           ))}
           <a href={siteConfig.location.googleMapsUrl} target="_blank" rel="noreferrer"><LanguageText en="Get directions" hi="रास्ता देखें" /></a>
         </p>
-
-        <FlipCards
-          cards={[
-            { front: ["Pick", "चुनें"], back: ["Choose categories and lot quantities on Collections.", "कलेक्शन पर श्रेणियाँ और लॉट चुनें।"] },
-            { front: ["Send", "भेजें"], back: ["Send your list to the shop on WhatsApp.", "अपनी सूची WhatsApp पर दुकान को भेजें।"] },
-            { front: ["Confirm", "पक्का करें"], back: ["Agree rate, stock and transport with the shop before ordering.", "ऑर्डर से पहले रेट, स्टॉक और ट्रांसपोर्ट तय करें।"] },
-          ]}
-        />
       </div>
     </section>
   );

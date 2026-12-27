@@ -49,17 +49,17 @@ export function ShowroomHero({ title, titleHi, text, textHi }: Props) {
 }
 
 const css = `
-.s3-hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; overflow: hidden; margin-bottom: 48px; padding: 48px; border-radius: 24px; background: radial-gradient(circle at 75% 50%, #3a4a3d, var(--charcoal) 65%); color: #f4f1e8; }
+.s3-hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; overflow: hidden; margin-bottom: 48px; padding: 48px; border-radius: 24px; background: radial-gradient(circle at 75% 50%, #4a403a, var(--charcoal) 65%); color: #f8f0e4; }
 .s3-hero h1 { margin: 0 0 18px; color: inherit; font: 400 clamp(40px, 5vw, 68px)/1.02 Georgia, serif; }
-.s3-hero p { max-width: 380px; line-height: 1.7; color: #c8c9c1; }
+.s3-hero p { max-width: 380px; line-height: 1.7; color: #cac4c0; }
 .s3-stage { --radius: 200px; display: grid; height: 360px; place-items: center; perspective: 1000px; }
 .s3-ring { position: relative; width: 140px; height: 205px; transform-style: preserve-3d; animation: s3-spin 24s linear infinite; }
 .s3-ring div { position: absolute; inset: 0; overflow: hidden; border: 1px solid var(--gold-light); border-radius: 14px; }
 .s3-ring img { object-fit: cover; }
 @keyframes s3-spin { from { transform: rotateX(-8deg) rotateY(0); } to { transform: rotateX(-8deg) rotateY(360deg); } }
-.vh-inner .vh-lookbook-card, .vh-inner .vh-photo-gallery__item { overflow: hidden; border-radius: 20px; box-shadow: 0 18px 40px rgba(25,55,36,.14); transition: transform .15s ease-out; }
-.vh-inner .vh-about__steps article, .vh-inner .vh-about-buyers article, .vh-inner .vh-season-guide article, .vh-inner .vh-contact-topics a { border: 0; border-radius: 20px; padding: 26px 22px; background: #fff; box-shadow: 0 18px 40px rgba(25,55,36,.12); transition: transform .15s ease-out; }
-.vh-inner .vh-contact-map-card, .vh-inner .vh-contact-phone-panel, .vh-inner .vh-about-feature__photo { overflow: hidden; border-radius: 24px; box-shadow: 0 24px 50px rgba(25,55,36,.18); }
+.vh-inner .vh-lookbook-card, .vh-inner .vh-photo-gallery__item { overflow: hidden; border-radius: 20px; box-shadow: 0 18px 40px rgba(68,23,30,.14); transition: transform .15s ease-out; }
+.vh-inner .vh-about__steps article, .vh-inner .vh-about-buyers article, .vh-inner .vh-season-guide article, .vh-inner .vh-contact-topics a { border: 0; border-radius: 20px; padding: 26px 22px; background: #fcf8f3; box-shadow: 0 18px 40px rgba(68,23,30,.12); transition: transform .15s ease-out; }
+.vh-inner .vh-contact-map-card, .vh-inner .vh-contact-phone-panel, .vh-inner .vh-about-feature__photo { overflow: hidden; border-radius: 24px; box-shadow: 0 24px 50px rgba(68,23,30,.18); }
 @media (max-width: 760px) { .s3-hero { grid-template-columns: 1fr; padding: 28px 20px; } .s3-stage { --radius: 135px; height: 290px; } .s3-ring { width: 95px; height: 140px; } }
 @media (prefers-reduced-motion: reduce) { .s3-ring { animation: none; transform: rotateX(-8deg) rotateY(-20deg); } }
 `;

@@ -44,16 +44,16 @@ export function FaqList({ items }: { items: Item[] }) {
 }
 
 const css = `
-.fq-search { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; padding: 0 18px; border: 1px solid var(--line-light); border-radius: 999px; background: #fff; }
-.fq-search:focus-within { outline: 3px solid #83b83f; }
+.fq-search { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; padding: 0 18px; border: 1px solid var(--line-light); border-radius: 999px; background: #fcf8f3; }
+.fq-search:focus-within { outline: 3px solid #a34353; }
 .fq-search input { width: 100%; min-height: 48px; border: 0; background: transparent; }
-.vh-inner .vh-faq-item { margin-bottom: 14px; border: 0; border-radius: 18px; background: #fff; box-shadow: 0 14px 34px rgba(25,55,36,.1); }
+.vh-inner .vh-faq-item { margin-bottom: 14px; border: 0; border-radius: 18px; background: #fcf8f3; box-shadow: 0 14px 34px rgba(68,23,30,.1); }
 .vh-inner .vh-faq-item summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px; list-style: none; cursor: pointer; }
 .vh-inner .vh-faq-item summary::-webkit-details-marker { display: none; }
 .vh-inner .vh-faq-item[open] summary svg { transform: rotate(180deg); }
 .vh-inner .vh-faq-item p { margin: 0; padding: 0 22px 22px; line-height: 1.75; }
-.fq-ask { margin-top: 28px; padding: 26px; border-radius: 24px; background: var(--charcoal); color: #f4f1e8; }
+.fq-ask { margin-top: 28px; padding: 26px; border-radius: 24px; background: var(--charcoal); color: #f8f0e4; }
 .fq-ask h2 { margin: 0 0 14px; color: inherit; font: 400 24px Georgia, serif; }
-.fq-ask textarea { display: block; width: 100%; margin-bottom: 14px; padding: 14px; border: 0; border-radius: 14px; background: #fff; color: var(--ink); font: inherit; }
+.fq-ask textarea { display: block; width: 100%; margin-bottom: 14px; padding: 14px; border: 0; border-radius: 14px; background: #fcf8f3; color: var(--ink); font: inherit; }
 .fq-ask a { display: inline-block; padding: 12px 22px; border-radius: 999px; background: var(--ui-fresh); color: var(--ui-deep); font-weight: 700; }
 `;

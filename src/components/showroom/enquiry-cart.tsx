@@ -53,11 +53,11 @@ export function EnquiryCart() {
 }
 
 const css = `
-.ec { margin-bottom: 32px; padding: 22px; border-radius: 20px; background: var(--charcoal); color: #f4f1e8; }
+.ec { margin-bottom: 32px; padding: 22px; border-radius: 20px; background: var(--charcoal); color: #f8f0e4; }
 .ec h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; font: 400 22px Georgia, serif; }
 .ec ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; padding: 0; list-style: none; }
 .ec li { display: flex; align-items: center; gap: 8px; padding: 8px 8px 8px 14px; border: 1px solid var(--line-dark); border-radius: 999px; font-size: 13px; }
 .ec button { display: grid; width: 26px; height: 26px; place-items: center; border: 0; border-radius: 50%; background: transparent; color: inherit; cursor: pointer; }
 .ec a { display: inline-block; padding: 12px 20px; border-radius: 999px; background: var(--ui-fresh); color: var(--ui-deep); font-weight: 700; }
-.vh-inner .vh-enquiry-form-wrap, .vh-inner .vh-enquiry-aside { border-radius: 24px; box-shadow: 0 24px 50px rgba(25,55,36,.16); }
+.vh-inner .vh-enquiry-form-wrap, .vh-inner .vh-enquiry-aside { border-radius: 24px; box-shadow: 0 24px 50px rgba(68,23,30,.16); }
 `;

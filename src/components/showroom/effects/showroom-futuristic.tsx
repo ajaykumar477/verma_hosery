@@ -10,8 +10,8 @@ type Props = {
   entryEnd: number;
 };
 
-const LIME = "#c9ef83";
-const CYAN = "#6fe8ff";
+const LIME = "#e7c58b";
+const CYAN = "#e7c487";
 const COUNT = 700;
 
 const glow = { transparent: true, depthWrite: false, blending: AdditiveBlending, side: DoubleSide, toneMapped: false } as const;
@@ -98,14 +98,14 @@ export function PauseOffscreen() {
 }
 
 export const futuristicStageCss = `
-.vh-journey .vh-stage { background: #0a1512; }
-.vh-journey .vh-stage .vh-stage__fallback { background: radial-gradient(ellipse at 70% 45%, #1e3d2c, #0a1512 65%); }
-.vh-journey .vh-stage .vh-stage__shade { background: linear-gradient(90deg, rgba(4,10,8,.55), transparent 55%), linear-gradient(0deg, rgba(4,10,8,.5), transparent 30%); }
-.vh-journey .vh-stage .vh-stage__story { border: 1px solid rgba(201,239,131,.28); border-left: 2px solid #c9ef83; border-radius: 18px; background: rgba(10,22,18,.72); color: #f2f7ee; box-shadow: 0 0 50px rgba(111,232,255,.12), 0 24px 60px rgba(0,0,0,.45); backdrop-filter: blur(18px); }
-.vh-journey .vh-stage .vh-stage__story em, .vh-journey .vh-stage .vh-stage__caption strong { color: #c9ef83; }
-.vh-journey .vh-stage .vh-eyebrow, .vh-journey .vh-stage .vh-chapter__copy, .vh-journey .vh-stage .vh-chapter__index { color: #b9c8bd; }
-.vh-journey .vh-stage .vh-stage__topline, .vh-journey .vh-stage .vh-stage__topline span, .vh-journey .vh-stage .vh-stage__caption, .vh-journey .vh-stage .vh-stage__caption span, .vh-journey .vh-stage .vh-stage__side-note { color: #d5e2d8; }
-.vh-journey .vh-stage .vh-stage__progress { background: rgba(255,255,255,.2); }
-.vh-journey .vh-stage .vh-stage__progress span { background: linear-gradient(90deg, #6fe8ff, #c9ef83); }
-.vh-journey .vh-stage .vh-button { border-color: #c9ef83; border-radius: 999px; background: #c9ef83; color: #10241a; box-shadow: 0 0 24px rgba(201,239,131,.35); }
+.vh-journey .vh-stage { background: #1f0a0e; }
+.vh-journey .vh-stage .vh-stage__fallback { background: radial-gradient(ellipse at 70% 45%, #501521, #1f0a0e 65%); }
+.vh-journey .vh-stage .vh-stage__shade { background: linear-gradient(90deg, rgba(18,6,8,.55), transparent 55%), linear-gradient(0deg, rgba(18,6,8,.5), transparent 30%); }
+.vh-journey .vh-stage .vh-stage__story { border: 1px solid rgba(231,197,139,.28); border-left: 2px solid #e7c58b; border-radius: 18px; background: rgba(32,11,14,.72); color: #faf4eb; box-shadow: 0 0 50px rgba(231,196,135,.12), 0 24px 60px rgba(0,0,0,.45); backdrop-filter: blur(18px); }
+.vh-journey .vh-stage .vh-stage__story em, .vh-journey .vh-stage .vh-stage__caption strong { color: #e7c58b; }
+.vh-journey .vh-stage .vh-eyebrow, .vh-journey .vh-stage .vh-chapter__copy, .vh-journey .vh-stage .vh-chapter__index { color: #c8bfb9; }
+.vh-journey .vh-stage .vh-stage__topline, .vh-journey .vh-stage .vh-stage__topline span, .vh-journey .vh-stage .vh-stage__caption, .vh-journey .vh-stage .vh-stage__caption span, .vh-journey .vh-stage .vh-stage__side-note { color: #e2dad5; }
+.vh-journey .vh-stage .vh-stage__progress { background: rgba(252,248,243,.2); }
+.vh-journey .vh-stage .vh-stage__progress span { background: linear-gradient(90deg, #e7c487, #e7c58b); }
+.vh-journey .vh-stage .vh-button { border-color: #e7c58b; border-radius: 999px; background: #e7c58b; color: #2f1015; box-shadow: 0 0 24px rgba(231,197,139,.35); }
 `;

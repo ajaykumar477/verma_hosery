@@ -111,30 +111,30 @@ export function FlipCards({ cards }: { cards: Flip[] }) {
 }
 
 const css = `
-.fu-ribbon { overflow: hidden; margin: 0 0 48px; padding: 18px 0; transform: rotate(-1.2deg); border-block: 1px solid rgba(111,232,255,.4); background: #07110e; box-shadow: 0 0 34px rgba(111,232,255,.25); }
+.fu-ribbon { overflow: hidden; margin: 0 0 48px; padding: 18px 0; transform: rotate(-1.2deg); border-block: 1px solid rgba(231,196,135,.4); background: #1a090b; box-shadow: 0 0 34px rgba(231,196,135,.25); }
 .fu-track { display: flex; width: max-content; animation: fu-run 30s linear infinite; }
 .fu-ribbon:hover .fu-track, .fu-ribbon:focus-within .fu-track { animation-play-state: paused; }
 .fu-track > div { display: flex; gap: 40px; padding-right: 40px; }
-.fu-track a { white-space: nowrap; color: #f2f7ee; font: 400 clamp(20px, 3vw, 32px) Georgia, serif; }
-.fu-track a::after { content: "✦"; margin-left: 40px; color: #c9ef83; font-size: .6em; }
+.fu-track a { white-space: nowrap; color: #faf4eb; font: 400 clamp(20px, 3vw, 32px) Georgia, serif; }
+.fu-track a::after { content: "✦"; margin-left: 40px; color: #e7c58b; font-size: .6em; }
 @keyframes fu-run { to { transform: translateX(-50%); } }
-.fu-flow { overflow: hidden; margin: 0 0 56px; padding: 40px 16px 24px; border-radius: 24px; background: radial-gradient(ellipse at 50% 30%, #1d4030, #07110e 70%); color: #f2f7ee; }
+.fu-flow { overflow: hidden; margin: 0 0 56px; padding: 40px 16px 24px; border-radius: 24px; background: radial-gradient(ellipse at 50% 30%, #521622, #1a090b 70%); color: #faf4eb; }
 .fu-stage { position: relative; height: clamp(300px, 40vw, 420px); perspective: 1100px; transform-style: preserve-3d; touch-action: pan-y; cursor: grab; }
-.fu-slide { position: absolute; top: 0; bottom: 0; left: calc(50% - min(130px, 30vw)); width: min(260px, 60vw); overflow: hidden; padding: 0; border: 1px solid rgba(201,239,131,.6); border-radius: 20px; background: #13261d; box-shadow: 0 0 34px rgba(111,232,255,.3); cursor: pointer; transition: transform .6s cubic-bezier(.2,.7,.2,1), opacity .6s; }
+.fu-slide { position: absolute; top: 0; bottom: 0; left: calc(50% - min(130px, 30vw)); width: min(260px, 60vw); overflow: hidden; padding: 0; border: 1px solid rgba(231,197,139,.6); border-radius: 20px; background: #321116; box-shadow: 0 0 34px rgba(231,196,135,.3); cursor: pointer; transition: transform .6s cubic-bezier(.2,.7,.2,1), opacity .6s; }
 .fu-slide img { object-fit: cover; }
 .fu-controls { display: flex; align-items: center; justify-content: center; gap: 20px; margin-top: 24px; }
-.fu-controls > button { display: grid; width: 46px; height: 46px; place-items: center; border: 1px solid #c9ef83; border-radius: 50%; background: transparent; color: #c9ef83; cursor: pointer; }
+.fu-controls > button { display: grid; width: 46px; height: 46px; place-items: center; border: 1px solid #e7c58b; border-radius: 50%; background: transparent; color: #e7c58b; cursor: pointer; }
 .fu-controls a { display: grid; min-width: 190px; gap: 4px; text-align: center; }
 .fu-controls strong { font: 400 24px Georgia, serif; }
-.fu-controls span { color: #c9ef83; font-size: 12px; text-decoration: underline; }
+.fu-controls span { color: #e7c58b; font-size: 12px; text-decoration: underline; }
 .fu-flips { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; margin: 64px 0 0; }
 .fu-flips button { padding: 0; border: 0; background: transparent; font: inherit; cursor: pointer; perspective: 900px; }
 .fu-card { display: grid; min-height: 210px; height: 100%; transform-style: preserve-3d; transition: transform .6s; }
 .fu-flips button[aria-pressed="true"] .fu-card { transform: rotateY(180deg); }
-.fu-card > span { grid-area: 1 / 1; display: grid; place-content: center; gap: 12px; padding: 24px; border: 1px solid rgba(201,239,131,.35); border-radius: 20px; background: linear-gradient(145deg, #13261d, #07110e); color: #f2f7ee; line-height: 1.6; backface-visibility: hidden; }
-.fu-card > span + span { transform: rotateY(180deg); background: #c9ef83; color: #10241a; font-weight: 700; }
+.fu-card > span { grid-area: 1 / 1; display: grid; place-content: center; gap: 12px; padding: 24px; border: 1px solid rgba(231,197,139,.35); border-radius: 20px; background: linear-gradient(145deg, #321116, #1a090b); color: #faf4eb; line-height: 1.6; backface-visibility: hidden; }
+.fu-card > span + span { transform: rotateY(180deg); background: #e7c58b; color: #2f1015; font-weight: 700; }
 .fu-card strong { font: 400 24px Georgia, serif; }
-.fu-card small { color: #c9ef83; }
-.fu-ribbon a:focus-visible, .fu-flow a:focus-visible, .fu-flow button:focus-visible, .fu-flips button:focus-visible { outline: 3px solid #6fe8ff; outline-offset: 3px; }
+.fu-card small { color: #e7c58b; }
+.fu-ribbon a:focus-visible, .fu-flow a:focus-visible, .fu-flow button:focus-visible, .fu-flips button:focus-visible { outline: 3px solid #e7c487; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .fu-track { animation: none; } .fu-ribbon { overflow-x: auto; } .fu-slide, .fu-card { transition: none; } }
 `;
